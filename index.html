@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071b20">
+  <title>A Little Bloom for You</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scene">
+    <div class="aurora aurora-one"></div>
+    <div class="aurora aurora-two"></div>
+    <div class="moon"></div>
+    <div class="stars" aria-hidden="true"></div>
+    <div class="vines vine-left"></div>
+    <div class="vines vine-right"></div>
+
+    <main class="stage">
+      <p class="eyebrow">SOME FELLING BLOOM WITHOUT WORDS</p>
+      <h1>Let love <span>JUST A LITTLE REMINDER THAT YOU ARE SPECIAL.</span></h1>
+      <p class="subheading">A LITTLE BOUQUET A LOT OF HAPPINESS.</p>
+
+      <div class="heart-halo" aria-hidden="true">
+        <svg viewBox="0 0 220 200" class="heart-svg">
+          <path d="M110 177 C88 155 18 111 18 61 C18 13 78 3 110 48 C142 3 202 13 202 61 C202 111 132 155 110 177Z"/>
+        </svg>
+      </div>
+
+      <div class="bouquet-wrap" id="bouquet">
+        <svg class="bouquet" viewBox="0 0 600 690" role="img" aria-label="A colourful bouquet of blooming pink and orange lilies wrapped with a ribbon">
+          <defs>
+            <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#fff1df" stop-opacity=".96"/>
+              <stop offset=".48" stop-color="#e9c6d6" stop-opacity=".94"/>
+              <stop offset="1" stop-color="#b88cae" stop-opacity=".98"/>
+            </linearGradient>
+            <linearGradient id="paperEdge" x1="0" y1="0" x2="1" y2="0">
+              <stop stop-color="#fff8ec"/><stop offset="1" stop-color="#d5a8c2"/>
+            </linearGradient>
+            <linearGradient id="stem" x1="0" y1="0" x2="1" y2="1">
+              <stop stop-color="#b4d78b"/><stop offset="1" stop-color="#2d7658"/>
+            </linearGradient>
+            <linearGradient id="pinkPetal" x1="0" y1="0" x2="0" y2="1">
+              <stop stop-color="#fff0f3"/><stop offset=".36" stop-color="#ff8da9"/><stop offset="1" stop-color="#d92e68"/>
+            </linearGradient>
+            <linearGradient id="coralPetal" x1="0" y1="0" x2="0" y2="1">
+              <stop stop-color="#fff2c5"/><stop offset=".4" stop-color="#ffad5a"/><stop offset="1" stop-color="#e66b36"/>
+            </linearGradient>
+            <radialGradient id="pollen"><stop stop-color="#fff8a6"/><stop offset=".55" stop-color="#f5c94b"/><stop offset="1" stop-color="#d58b27"/></radialGradient>
+            <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            <g id="lilyPink">
+              <g class="petals">
+                <path d="M0 0 C-38 -28 -51 -91 -8 -132 C18 -97 30 -37 0 0Z" fill="url(#pinkPetal)" stroke="#ffd9e2" stroke-width="2"/>
+                <path d="M0 0 C-38 -28 -51 -91 -8 -132 C18 -97 30 -37 0 0Z" fill="url(#pinkPetal)" stroke="#ffd9e2" stroke-width="2" transform="rotate(60)"/>
+                <path d="M0 0 C-38 -28 -51 -91 -8 -132 C18 -97 30 -37 0 0Z" fill="url(#pinkPetal)" stroke="#ffd9e2" stroke-width="2" transform="rotate(120)"/>
+                <path d="M0 0 C-38 -28 -51 -91 -8 -132 C18 -97 30 -37 0 0Z" fill="url(#pinkPetal)" stroke="#ffd9e2" stroke-width="2" transform="rotate(180)"/>
+                <path d="M0 0 C-38 -28 -51 -91 -8 -132 C18 -97 30 -37 0 0Z" fill="url(#pinkPetal)" stroke="#ffd9e2" stroke-width="2" transform="rotate(240)"/>
+                <path d="M0 0 C-38 -28 -51 -91 -8 -132 C18 -97 30 -37 0 0Z" fill="url(#pinkPetal)" stroke="#ffd9e2" stroke-width="2" transform="rotate(300)"/>
+              </g>
+              <circle r="17" fill="url(#pollen)" stroke="#fff0a1" stroke-width="2"/>
+              <g stroke="#e5b94d" stroke-width="3" stroke-linecap="round">
+                <path d="M0 -5 Q-3 -30 -17 -43"/><path d="M5 -3 Q22 -23 32 -26"/><path d="M-5 4 Q-27 14 -33 28"/>
+              </g>
+              <g fill="#f8d86a"><ellipse cx="-18" cy="-44" rx="6" ry="4"/><ellipse cx="33" cy="-27" rx="6" ry="4"/><ellipse cx="-34" cy="29" rx="6" ry="4"/></g>
+            </g>
+            <g id="lilyOrange">
+              <g>
+                <path d="M0 0 C-35 -26 -46 -83 -7 -119 C17 -88 27 -35 0 0Z" fill="url(#coralPetal)" stroke="#ffe1a2" stroke-width="2"/>
+                <path d="M0 0 C-35 -26 -46 -83 -7 -119 C17 -88 27 -35 0 0Z" fill="url(#coralPetal)" stroke="#ffe1a2" stroke-width="2" transform="rotate(60)"/>
+                <path d="M0 0 C-35 -26 -46 -83 -7 -119 C17 -88 27 -35 0 0Z" fill="url(#coralPetal)" stroke="#ffe1a2" stroke-width="2" transform="rotate(120)"/>
+                <path d="M0 0 C-35 -26 -46 -83 -7 -119 C17 -88 27 -35 0 0Z" fill="url(#coralPetal)" stroke="#ffe1a2" stroke-width="2" transform="rotate(180)"/>
+                <path d="M0 0 C-35 -26 -46 -83 -7 -119 C17 -88 27 -35 0 0Z" fill="url(#coralPetal)" stroke="#ffe1a2" stroke-width="2" transform="rotate(240)"/>
+                <path d="M0 0 C-35 -26 -46 -83 -7 -119 C17 -88 27 -35 0 0Z" fill="url(#coralPetal)" stroke="#ffe1a2" stroke-width="2" transform="rotate(300)"/>
+              </g>
+              <circle r="14" fill="url(#pollen)"/>
+              <g stroke="#f5d06a" stroke-width="3" stroke-linecap="round"><path d="M0 -4 Q-4 -28 -15 -38"/><path d="M4 -2 Q20 -19 28 -22"/><path d="M-3 5 Q-22 13 -29 25"/></g>
+              <g fill="#fff0a1"><circle cx="-15" cy="-39" r="5"/><circle cx="29" cy="-23" r="5"/><circle cx="-30" cy="26" r="5"/></g>
+            </g>
+          </defs>
+
+          <!-- stems and leaves -->
+          <g class="greenery" stroke="url(#stem)" stroke-width="8" fill="none" stroke-linecap="round">
+            <path d="M294 410 Q245 290 150 150"/><path d="M300 420 Q330 260 430 110"/>
+            <path d="M292 430 Q200 330 65 270"/><path d="M310 420 Q410 320 530 260"/>
+            <path d="M300 420 Q285 250 285 80"/><path d="M305 425 Q365 350 390 300"/>
+          </g>
+          <g class="leaves" fill="#367b59" stroke="#9bc98a" stroke-width="2">
+            <path d="M220 350 Q110 292 100 220 Q190 245 220 350Z"/><path d="M365 335 Q460 258 493 190 Q405 220 365 335Z"/>
+            <path d="M250 395 Q140 390 85 330 Q190 315 250 395Z"/><path d="M345 390 Q460 380 520 315 Q415 310 345 390Z"/>
+            <path d="M280 310 Q210 240 218 170 Q286 215 280 310Z"/><path d="M330 310 Q390 220 385 155 Q320 215 330 310Z"/>
+          </g>
+
+          <!-- flowers -->
+          <g class="flower flower-back"><use href="#lilyOrange" transform="translate(135 225) scale(.77) rotate(-19)"/></g>
+          <g class="flower flower-back"><use href="#lilyPink" transform="translate(450 205) scale(.74) rotate(17)"/></g>
+          <g class="flower flower-back"><use href="#lilyOrange" transform="translate(285 130) scale(.62) rotate(7)"/></g>
+          <g class="flower flower-mid"><use href="#lilyPink" transform="translate(205 305) scale(.82) rotate(-12)"/></g>
+          <g class="flower flower-mid"><use href="#lilyOrange" transform="translate(390 315) scale(.77) rotate(16)"/></g>
+          <g class="flower flower-front"><use href="#lilyPink" transform="translate(300 270) scale(1.05) rotate(4)"/></g>
+          <g class="flower flower-front"><use href="#lilyPink" transform="translate(110 380) scale(.53) rotate(-24)"/></g>
+          <g class="flower flower-front"><use href="#lilyOrange" transform="translate(480 390) scale(.53) rotate(20)"/></g>
+
+          <!-- tiny white filler flowers -->
+          <g class="filler" fill="#fff6ed" filter="url(#glow)">
+            <g transform="translate(90 175)"><circle r="7"/><circle cx="15" cy="-7" r="5"/><circle cx="-13" cy="-12" r="5"/><circle cx="4" cy="-20" r="5"/></g>
+            <g transform="translate(490 150)"><circle r="6"/><circle cx="14" cy="-9" r="5"/><circle cx="-12" cy="-13" r="5"/><circle cx="2" cy="-21" r="5"/></g>
+            <g transform="translate(185 120)"><circle r="5"/><circle cx="13" cy="-8" r="4"/><circle cx="-10" cy="-12" r="4"/></g>
+            <g transform="translate(420 430)"><circle r="5"/><circle cx="12" cy="-8" r="4"/><circle cx="-10" cy="-11" r="4"/></g>
+          </g>
+
+          <!-- bouquet wrapping -->
+          <g class="wrapping">
+            <path d="M78 385 Q300 455 522 385 L335 660 Q305 682 277 660Z" fill="url(#paper)" stroke="#ffe7ec" stroke-width="4"/>
+            <path d="M78 385 Q160 420 220 424 L302 670 L277 660Z" fill="#fff0e8" opacity=".44"/>
+            <path d="M522 385 Q440 420 380 424 L302 670 L335 660Z" fill="#a979a5" opacity=".25"/>
+            <path d="M93 410 Q300 480 507 410" fill="none" stroke="url(#paperEdge)" stroke-width="5" opacity=".9"/>
+            <path d="M102 435 Q300 500 498 435" fill="none" stroke="#fff8f1" stroke-width="2" opacity=".65"/>
+            <g class="paper-specks" fill="#fff" opacity=".9">
+              <circle cx="145" cy="480" r="3"/><circle cx="180" cy="520" r="2"/><circle cx="230" cy="550" r="3"/><circle cx="395" cy="500" r="3"/><circle cx="450" cy="465" r="2"/><circle cx="350" cy="580" r="2"/><circle cx="275" cy="610" r="2"/><circle cx="420" cy="550" r="2"/>
+            </g>
+          </g>
+          <g class="ribbon">
+            <path d="M176 452 Q300 485 425 452" fill="none" stroke="#d93d68" stroke-width="17" stroke-linecap="round"/>
+            <path d="M290 468 C250 430 225 462 264 482 C280 490 296 480 300 470 C309 493 343 490 352 469 C363 443 326 440 300 468Z" fill="#ed6684" stroke="#ffb2c2" stroke-width="3"/>
+            <path d="M286 482 Q260 555 230 590 Q250 540 253 490Z" fill="#d93d68" stroke="#ff9eb4" stroke-width="3"/>
+            <path d="M312 482 Q345 550 370 584 Q358 535 352 490Z" fill="#d93d68" stroke="#ff9eb4" stroke-width="3"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="message">
+        <span class="message-line">MAY YOUR DAY ALWAYS BLOOM WITH JOY,</span>
+        <span class="message-line">FOR SOMEONE WHO MAKES LIFE BEAUTIFUL,</span>
+        <span class="message-line highlight">SOME PEOPLE ARE FLOWERS IN THE GARDEN OF LIFE</span>
+      </div>
+      <button id="bloomButton" type="button">✦WHERE LITTLE MOMENTS TURN INTO MAGIC  </button>
+      <p class="signature">MADE OF PETALS AND PURE FEELINGS,WITH LOVE JUST FOR YOU<span>♡</span></p>
+    </main>
+    <div class="floating-hearts" aria-hidden="true"></div>
+    <div class="petal-drift" aria-hidden="true"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
